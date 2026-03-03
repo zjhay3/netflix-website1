@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" href="Netflix.png" type="image/png">
+    <title>Netflix</title>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <div class="nav" id="nav">
+        <a href="index.html" id="logoLink"><img src="img/logo_netflix.png" alt="" class="nav_logo" /></a>
+        <img src="img/logo_netflix_avatar.png" alt="" class="nav_avatar" />
+    </div>
+
+    <!-- HEADER -->
+    <div class="banner">
+        <div class="banner_contents">
+            <h1 class="banner_title">Monarch: Legacy of Monsters</h1>
+            <div class="banner_description">
+                Monarch: Legacy of Monsters is an American monster television series created by Chris Black and Matt Fraction and produced by Legendary Television.[1] Based on Godzilla by Toho Co., Ltd, it is the sixth installment and the second television series in the MonsterVerse franchise. Following the events of Godzilla (2014), the ten-episode series[2] follows members of the Monarch organization as they encounter Godzilla and other monsters called Titans, across a half century.
+            </div>
+        </div>
+        <div class="banner_fadeBottom"></div>
+    </div>
+    
+    <!-- TRENDING NOW -->
+    <div class="row">
+        <h2>Trending Now</h2>
+        <div class="row_visuals">
+            <a href="series1.html"><img src="img/series1.jpg" alt="Aftermath" class="row_visual_large"></a>
+            <a href="series2.html"><img src="img/series2.jpg" alt="Departure" class="row_visual_large"></a>
+            <a href="series3.html"><img src="img/series3.jpg" alt="Secret and Lies" class="row_visual_large"></a>
+            <a href="series4.html"><img src="img/series4.jpg" alt="Parallels and Interiors" class="row_visual_large"></a>
+            <a href="series5.html"><img src="img/series5.jpg" alt="The Way Out" class="row_visual_large"></a>
+            <a href="series6.html"><img src="img/series6.jpg" alt="Terrifying Miracles" class="row_visual_large"></a>
+            <a href="series7.html"><img src="img/series7.jpg" alt="Will the Real May Please Stand Up?" class="row_visual_large"></a>
+            <a href="series8.html"><img src="img/series8.jpg" alt="Birthright" class="row_visual_large"></a>
+            <a href="series9.html"><img src="img/series9.jpg" alt="Axis Mundi" class="row_visual_large"></a>
+            <a href="series10.html"><img src="img/series10.jpg" alt="Beyond Logic" class="row_visual_large"></a>
+        </div>
+    </div>
+
+    <!-- TOP RATED -->
+    <div class="row">
+        <h2>Top Rated</h2>
+        <div class="row_visuals">
+            <a href="series1.html"><img src="img/series1.jpg" alt="Aftermath" class="row_visual_large"></a>
+            <a href="series2.html"><img src="img/series2.jpg" alt="Departure" class="row_visual_large"></a>
+            <a href="series3.html"><img src="img/series3.jpg" alt="Secret and Lies" class="row_visual_large"></a>
+            <a href="series4.html"><img src="img/series4.jpg" alt="Parallels and Interiors" class="row_visual_large"></a>
+            <a href="series5.html"><img src="img/series5.jpg" alt="The Way Out" class="row_visual_large"></a>
+            <a href="series6.html"><img src="img/series6.jpg" alt="Terrifying Miracles" class="row_visual_large"></a>
+            <a href="series7.html"><img src="img/series7.jpg" alt="Will the Real May Please Stand Up?" class="row_visual_large"></a>
+            <a href="series8.html"><img src="img/series8.jpg" alt="Birthright" class="row_visual_large"></a>
+            <a href="series9.html"><img src="img/series9.jpg" alt="Axis Mundi" class="row_visual_large"></a>
+            <a href="series10.html"><img src="img/series10.jpg" alt="Beyond Logic" class="row_visual_large"></a>
+        </div>
+    </div>
+
+    <!-- ANIME -->
+    <div class="row">
+        <h2>Anime</h2>
+        <div class="row_visuals">
+            <a href="series1.html"><img src="img/series1.jpg" alt="Aftermath" class="row_visual_large"></a>
+            <a href="series2.html"><img src="img/series2.jpg" alt="Departure" class="row_visual_large"></a>
+            <a href="series3.html"><img src="img/series3.jpg" alt="Secret and Lies" class="row_visual_large"></a>
+            <a href="series4.html"><img src="img/series4.jpg" alt="Parallels and Interiors" class="row_visual_large"></a>
+            <a href="series5.html"><img src="img/series5.jpg" alt="The Way Out" class="row_visual_large"></a>
+            <a href="series6.html"><img src="img/series6.jpg" alt="Terrifying Miracles" class="row_visual_large"></a>
+            <a href="series7.html"><img src="img/series7.jpg" alt="Will the Real May Please Stand Up?" class="row_visual_large"></a>
+            <a href="series8.html"><img src="img/series8.jpg" alt="Birthright" class="row_visual_large"></a>
+            <a href="series9.html"><img src="img/series9.jpg" alt="Axis Mundi" class="row_visual_large"></a>
+            <a href="series10.html"><img src="img/series10.jpg" alt="Beyond Logic" class="row_visual_large"></a>
+        </div>
+    </div>
+    
+    <script>
+        const nav = document.getElementById("nav");
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY >= 100) {
+                nav.classList.add('nav_black');
+            } else {
+                nav.classList.remove('nav_black');
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', function () {
+            var logoLink = document.getElementById('logoLink');
+            
+            logoLink.addEventListener('click', function (event) {
+                event.preventDefault();
+                
+                var scrollDistance = window.pageYOffset || document.documentElement.scrollTop;
+                
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
